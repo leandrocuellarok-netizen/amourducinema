@@ -37,3 +37,21 @@
 body:before,body:after,main:before,main:after{content:none!important}
 @media(max-width:760px){.shell,.wrap{width:calc(100% - 32px)}.topline{font-size:9px}.wordmark{padding:22px 0 18px}.nav{justify-content:flex-start;overflow-x:auto;gap:22px}.nav a{white-space:nowrap}.issuebar{font-size:9px}.hero{grid-template-columns:1fr}.hero-copy{min-height:450px}.hero-image{min-height:360px}.manifesto{grid-template-columns:1fr;gap:24px}.cards,.library-grid,.reviews-grid{grid-template-columns:1fr}.card{min-height:220px}.film-strip{grid-template-columns:1fr}.strip-image{min-height:260px}.footer-top,.footer-bottom{flex-direction:column}.footer-links{gap:14px}.page-grid{grid-template-columns:1fr;gap:30px}.page{padding:58px 0}.section-head{display:block}.section-head p{margin-top:16px}.news-card{padding:28px 0}.reviews{margin-top:48px}}
 @media(prefers-reduced-motion:no-preference){.hero-image img{transition:transform 1.2s ease}.hero-image:hover img{transform:scale(1.025)}}
+
+/* Formación: ficha del seminario */
+.seminar-section{padding:0 0 90px}
+.seminar-layout{border-top:5px solid var(--ink);padding-top:24px;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(280px,.8fr);gap:clamp(24px,4vw,56px);align-items:start}
+.seminar-title{font:500 clamp(38px,6vw,76px)/.98 var(--serif);text-transform:uppercase;letter-spacing:-.055em;margin:18px 0 24px;overflow-wrap:anywhere}
+.seminar-title span{display:block;color:var(--orange)}
+.seminar-main .copy{max-width:680px}
+.seminar-date{margin:28px 0 0;border-top:2px solid var(--ink);padding-top:18px;font-size:15px;line-height:1.8}
+.seminar-film{border-top:5px solid var(--yellow);min-width:0}
+.seminar-film h2{margin:15px 0;font-size:clamp(25px,3vw,36px);line-height:1.08;overflow-wrap:anywhere}
+.seminar-film ul{padding-left:18px;margin:18px 0;font:14px/1.8 var(--sans);color:#514f49}
+.seminar-film .status{line-height:1.7}
+@media(max-width:760px){
+  .seminar-section{padding-bottom:58px}
+  .seminar-layout{grid-template-columns:minmax(0,1fr);gap:26px;padding-top:18px}
+  .seminar-title{font-size:clamp(36px,10vw,58px);line-height:1}
+  .seminar-film{padding:24px 20px}
+}
