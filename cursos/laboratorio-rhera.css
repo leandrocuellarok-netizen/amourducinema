@@ -75,3 +75,7 @@
 .rhera-support>a{font:600 clamp(15px,2vw,22px) var(--mono);letter-spacing:.06em;text-decoration:none}
 .rhera-support>a span{color:var(--orange)}
 @media(max-width:760px){.rhera-price-grid{grid-template-columns:1fr}.rhera-support{align-items:flex-start;flex-direction:column}}
+
+.rhera-edition{margin:0;padding:22px clamp(20px,3vw,34px);border-left:4px solid var(--orange);background:rgba(255,255,255,.28)}
+.rhera-edition-tag{font:500 10px/1.6 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--orange)}
+.rhera-edition p{font:400 clamp(16px,1.8vw,20px)/1.65 var(--serif);max-width:920px;margin:12px 0 0;color:var(--ink)}
